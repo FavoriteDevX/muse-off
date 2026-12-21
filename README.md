@@ -128,6 +128,8 @@ npm test
 
 The CI workflow (`.github/workflows/ci.yml`) runs all tests on every push and pull request.
 
+Note: this repository uses Git's SHA-256 object format, which `actions/checkout` cannot fetch, so the workflows check out the commit with plain `git` commands instead.
+
 ## Project structure
 
 ```
