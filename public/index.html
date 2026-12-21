@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Muse Off — Turn off Muse AI in WhatsApp</title>
+  <meta name="description" content="Free step-by-step guide to turn off Muse, Meta's AI agent, in WhatsApp on Android and iPhone. Disconnect it, stop AI training and erase its data. Private and works offline.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f3d3e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1617" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Muse Off">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta property="og:title" content="Muse Off — Turn off Muse AI in WhatsApp">
+  <meta property="og:description" content="Step-by-step guide for Android and iPhone. Private, free and works offline.">
+  <meta property="og:type" content="website">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/guide.js" defer></script>
+  <script src="js/state.js" defer></script>
+  <script src="js/qr.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#checklist">Skip to the steps</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="Muse Off home">
+        <img src="icons/icon.svg" alt="" width="32" height="32">
+        <span>Muse Off</span>
+      </a>
+      <div class="platform-switch" role="radiogroup" aria-label="Your phone">
+        <button type="button" role="radio" data-platform="android" aria-checked="false">Android</button>
+        <button type="button" role="radio" data-platform="ios" aria-checked="false">iPhone</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div class="col-side">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Turn off Muse in WhatsApp</h1>
+        <p class="lead">
+          Muse is Meta's AI agent inside WhatsApp. This guide shows you exactly where to tap to
+          disconnect it, stop it from training on your chats and erase what it stored.
+        </p>
+        <ul class="trust">
+          <li>Uses only WhatsApp's and Meta's own settings</li>
+          <li>Your chats with people are never touched</li>
+          <li>No sign-in, nothing installed, nothing sent anywhere</li>
+        </ul>
+        <p class="verified">Checked against the official help pages on <time data-verified>December 21, 2026</time>.</p>
+        <p class="hero-cta">
+          <button type="button" class="btn btn-primary" data-command="start">Start now</button>
+          <span class="muted">or pick another plan below</span>
+        </p>
+      </section>
+
+      <section id="handoff" class="card handoff" aria-labelledby="handoff-title" hidden>
+        <h2 id="handoff-title">Continue on your phone</h2>
+        <p>WhatsApp only lets you disconnect Muse on your primary phone. Scan this code with your phone's camera to continue there. Your choices come along.</p>
+        <div class="handoff-body">
+          <div id="handoff-qr" class="qr"></div>
+          <div class="handoff-actions">
+            <a id="handoff-link" class="handoff-link" href="./">./</a>
+            <button type="button" class="btn btn-secondary" data-command="copy-link">Copy link</button>
+          </div>
+        </div>
+        <p id="handoff-local" class="callout callout-info" hidden>
+          This address only works on this computer. Publish the site (see the README) or open it from your phone on the same network.
+        </p>
+      </section>
+
+      <section class="plans-section" aria-labelledby="plans-title">
+        <h2 id="plans-title">What do you want to do?</h2>
+        <div id="plans" class="plans" role="radiogroup" aria-labelledby="plans-title"></div>
+      </section>
+    </div>
+
+    <div class="col-main">
+      <section id="checklist" class="checklist" aria-labelledby="plan-title" tabindex="-1">
+        <div class="checklist-head">
+          <h2 id="plan-title">Turn Muse off in WhatsApp</h2>
+          <p id="plan-description" class="muted"></p>
+          <div class="progress">
+            <div id="progress-bar" class="progress-bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <span id="progress-text" class="progress-text">0 of 0 steps done</span>
+          </div>
+        </div>
+
+        <ol id="steps" class="steps"></ol>
+
+        <div id="complete" class="card complete" tabindex="-1" hidden>
+          <h3>All done</h3>
+          <p id="complete-text"></p>
+          <p class="muted">The Muse icon stays on the Chats screen because WhatsApp has no option to hide it. It does nothing unless you tap it.</p>
+          <div class="complete-actions">
+            <button type="button" class="btn btn-primary" data-command="share">Help someone else</button>
+          </div>
+          <div id="other-plans" class="other-plans"></div>
+        </div>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Questions</h2>
+        <div id="faq-list"></div>
+      </section>
+
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources</h2>
+        <p class="muted">Every step comes from WhatsApp's and Meta's official pages below, checked on <time data-verified>December 21, 2026</time>. Pages marked "independent" are reporting, listed for context. Apps change: if a button looks different, follow the closest match or the official page.</p>
+        <ul id="source-list" class="source-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-actions">
+      <button type="button" class="btn btn-secondary" data-command="share">Share this guide</button>
+      <button type="button" class="btn btn-secondary" data-command="copy-checklist">Copy checklist</button>
+      <button type="button" class="btn btn-secondary" data-command="print">Print</button>
+      <button type="button" class="btn btn-ghost" data-command="reset">Reset progress</button>
+    </div>
+    <p class="disclaimer">
+      Muse Off is an independent, open-source guide. It is not affiliated with, endorsed by or connected to
+      Meta Platforms or WhatsApp. Muse, Meta AI and WhatsApp are trademarks of their owners.
+      This site does not access your phone or accounts and collects no data; progress is stored only in this browser.
+    </p>
+    <p class="disclaimer">
+      Something changed in the app? <a href="https://github.com/FavoriteDevX/muse-off/issues" target="_blank" rel="noopener noreferrer">Report it on GitHub</a>.
+    </p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">
+      <h2>JavaScript is off</h2>
+      <p>The interactive checklist needs JavaScript. The official instructions are here:</p>
+      <ul>
+        <li><a href="https://faq.whatsapp.com/1516007700293140/">How to connect or disconnect your WhatsApp account from Muse (WhatsApp Help Center)</a></li>
+        <li><a href="https://www.meta.com/help/superintelligence/2225571704857152/">How to manage your Muse data (Meta Help Center)</a></li>
+        <li><a href="https://faq.whatsapp.com/688464770796037/">How to delete your chats with Meta AI (WhatsApp Help Center)</a></li>
+      </ul>
+      <p>Quick version: open WhatsApp on your primary phone, open the chat with your Muse agent, tap its picture, tap "Disconnect from …" and then "Disconnect".</p>
+    </div>
+  </noscript>
+</body>
+</html>
